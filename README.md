@@ -1,0 +1,2 @@
+# Power-Performance-Trade-off-Analysis-in-Embedded-Systems-A-Software-Based-Design-Stage-Study-.
+Energy efficiency is critical in modern embedded systems. This software-based study analyzes how CPU frequency affects execution time, power, and energy usage. Results show that higher frequencies, despite higher power, can reduce total energy per task by enabling faster execution and longer sleep periods.
